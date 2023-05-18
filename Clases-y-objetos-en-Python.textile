@@ -2,4 +2,6 @@
 **Fecha:**14/05/2023
 **Curso:**2 ciclo
 **Materia:**Programación Orientada a los Objetos
-**Objetivo:** Realizar una consulta teórica y práctica sobre la implementación de clases, objetos y constructores en lenguaje de programación Python
+**Objetivo:** Realizar una consulta teórica y práctica sobre la implementación de clases, objetos y constructores en lenguaje de programación 
+
+
